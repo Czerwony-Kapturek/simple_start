@@ -1,0 +1,22 @@
+{
+    "name": "Simple Start Tab Extension",
+    "description": "A simple start tab extension based on bookmark bar",
+    "version": "1.0",
+    "manifest_version": 3,
+    "action": {
+        "default_title": "Simple Start Tab Extension",
+        "default_icon": {
+            "16": "images/black-star-icon.svg",
+            "32": "images/black-star-icon.svg",
+            "48": "images/black-star-icon.svg",
+            "128": "images/black-star-icon.svg"
+        },
+        "default_popup": "popup.html"
+    },
+    "chrome_url_overrides": {
+        "newtab": "newtab.html"
+    },
+    "permissions": [
+        "tabGroups", "bookmarks", "tabs"
+    ]
+}
